@@ -121,6 +121,8 @@ fn main() {
         println!("Zafran's Machine: done!");
     });
 
+    println!("Zafran's Machine: hey hey");
+
     drop(spawner);
 
     executor.run();
