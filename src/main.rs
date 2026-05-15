@@ -121,9 +121,21 @@ fn main() {
         println!("Zafran's Machine: done!");
     });
 
+    spawner.spawn(async {
+        println!("Zafran's Machine: howdy2!");
+        TimerFuture::new(Duration::new(2, 0)).await;
+        println!("Zafran's Machine: done2!");
+    });
+
+    spawner.spawn(async {
+        println!("Zafran's Machine: howdy3!");
+        TimerFuture::new(Duration::new(2, 0)).await;
+        println!("Zafran's Machine: done3!");
+    });
+
     println!("Zafran's Machine: hey hey");
 
-    drop(spawner);
+    // drop(spawner);
 
     executor.run();
 }
